@@ -121,11 +121,6 @@ public class PreferencesProvider {
         return value;
     }
 
-    public String getCollectorLowBatteryAction() {
-        String value = stringPreferenceProvider.getPreference(R.string.preferences_collector_low_battery_action_key, R.string.preferences_collector_low_battery_action_default_value);
-        return value;
-    }
-
     public int getCollectorLowBatteryLevel() {
         int value = integerPreferenceProvider.getPreference(R.string.preferences_collector_low_battery_level_key, R.integer.preferences_collector_low_battery_level_default_value);
         return value;

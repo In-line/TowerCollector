@@ -67,14 +67,6 @@
             app:summaryOn="@string/preferences_collector_low_battery_respect_battery_saver_on_summary"
             app:title="@string/preferences_collector_low_battery_respect_battery_saver_title" />
 
-        <info.zamojski.soft.towercollector.controls.HtmlSummaryListPreference
-            app:defaultValue="@string/preferences_collector_low_battery_action_default_value"
-            app:entries="@array/preferences_collector_low_battery_action_entries_labels"
-            app:entryValues="@array/preferences_collector_low_battery_action_entries_values"
-            app:key="@string/preferences_collector_low_battery_action_key"
-            app:summary="@string/preferences_collector_low_battery_action_summary"
-            app:title="@string/preferences_collector_low_battery_action_title" />
-
         <SeekBarPreference
             android:max="@integer/preferences_collector_frequency_throttling_max_value"
             app:allowDividerBelow="true"

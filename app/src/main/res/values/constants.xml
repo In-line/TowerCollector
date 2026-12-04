@@ -110,10 +110,6 @@
     <string name="preferences_start_collector_at_startup_key" translatable="false">start_collector_at_startup</string>
     <bool name="preferences_start_collector_at_startup_default_value" translatable="false">false</bool>
 
-    <string name="preferences_collector_low_battery_action_key" translatable="false">collector_low_battery_action</string>
-    <string name="preferences_collector_low_battery_action_default_value" translatable="false">@string/preferences_collector_low_battery_action_entries_value_none</string>
-    <string name="preferences_collector_low_battery_action_entries_value_none" translatable="false">none</string>
-    <string name="preferences_collector_low_battery_action_entries_value_stop" translatable="false">stop</string>
 
     <string name="preferences_collector_low_battery_level_key" translatable="false">collector_low_battery_level</string>
     <integer name="preferences_collector_low_battery_level_default_value" translatable="false">15</integer>

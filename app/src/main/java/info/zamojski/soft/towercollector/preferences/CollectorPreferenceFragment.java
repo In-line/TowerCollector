@@ -37,7 +37,6 @@ import timber.log.Timber;
 public class CollectorPreferenceFragment extends DialogEnabledPreferenceFragment implements OnSharedPreferenceChangeListener {
 
     private ListPreference collectorKeepScreenOnPreference;
-    private ListPreference collectorLowBatteryActionPreference;
     private SwitchPreferenceCompat startCollectorAtBootPreference;
 
     @Override
@@ -45,7 +44,6 @@ public class CollectorPreferenceFragment extends DialogEnabledPreferenceFragment
         addPreferencesFromResource(R.xml.preferences_collector);
 
         collectorKeepScreenOnPreference = findPreference(getString(R.string.preferences_collector_keep_screen_on_mode_key));
-        collectorLowBatteryActionPreference = findPreference(getString(R.string.preferences_collector_low_battery_action_key));
         startCollectorAtBootPreference = findPreference(getString(R.string.preferences_start_collector_at_boot_key));
 
         setupCollectorAtBootPreference();
@@ -101,7 +99,6 @@ public class CollectorPreferenceFragment extends DialogEnabledPreferenceFragment
         PreferenceManager.getDefaultSharedPreferences(getActivity()).registerOnSharedPreferenceChangeListener(this);
         // set summaries
         setupListPreferenceSummary(collectorKeepScreenOnPreference, R.string.preferences_collector_keep_screen_on_summary);
-        setupListPreferenceSummary(collectorLowBatteryActionPreference, R.string.preferences_collector_low_battery_action_summary);
         if (startCollectorAtBootPreference.isChecked() && GpsUtils.isBackgroundLocationAware() && !PermissionUtils.hasPermission(getContext(), Manifest.permission.ACCESS_BACKGROUND_LOCATION)) {
             startCollectorAtBootPreference.setChecked(false);
             if (GpsUtils.isBackgroundLocationPermissionHidden()) {
@@ -134,11 +131,6 @@ public class CollectorPreferenceFragment extends DialogEnabledPreferenceFragment
             if (MyApplication.isBackgroundTaskRunning(CollectorService.class)) {
                 Toast.makeText(getActivity(), R.string.preferences_restart_collector, Toast.LENGTH_SHORT).show();
             }
-        } else if (getString(R.string.preferences_collector_low_battery_action_key).equals(key)) {
-            String collectorLowBatteryActionValue = collectorLowBatteryActionPreference.getValue();
-            CharSequence collectorLowBatteryActionLabel = collectorLowBatteryActionPreference.getEntry();
-            Timber.d("onSharedPreferenceChanged(): User set low battery action = \"%s\"", collectorLowBatteryActionValue);
-            collectorLowBatteryActionPreference.setSummary(formatValueString(R.string.preferences_collector_low_battery_action_summary, collectorLowBatteryActionLabel));
         }
     }
 

@@ -439,10 +439,8 @@
     <string name="preferences_start_collector_at_boot_title">Start collecting at device boot</string>
     <string name="preferences_start_collector_at_boot_on_summary">Collecting will be automatically started at device boot. The app must be installed on internal memory to make it working.</string>
     <string name="preferences_start_collector_at_boot_off_summary">The app will not start collecting at device boot. The app can be installed anywhere. The background location permission must be granted to use this function, otherwise the app will not be able to collect measurements.</string>
-    <string name="preferences_collector_low_battery_action_title">Low battery action</string>
-    <string name="preferences_collector_low_battery_action_summary">Defines what will happen when battery level goes low and collector is running.</string>
     <string name="preferences_collector_low_battery_level_title">Low battery level</string>
-    <string name="preferences_collector_low_battery_level_summary">Battery percentage at which the low battery action below is triggered while collecting. Set to 100 to disable the level check.</string>
+    <string name="preferences_collector_low_battery_level_summary">Battery percentage at which collecting stops. Set to 100 to disable the level check.</string>
     <string name="preferences_collector_low_battery_respect_battery_saver_title">Respect battery saver</string>
     <string name="preferences_collector_low_battery_respect_battery_saver_on_summary">Collecting will also stop when Android reports low battery or turns on Battery Saver, even if that happens above the selected level.</string>
     <string name="preferences_collector_low_battery_respect_battery_saver_off_summary">Only the selected battery level is used. Android\'s own low battery warning and Battery Saver are ignored.</string>
@@ -478,8 +476,6 @@
     <string name="preferences_keep_screen_on_mode_disabled">Disabled</string>
     <string name="preferences_keep_screen_on_mode_dim">Dimmed</string>
     <string name="preferences_keep_screen_on_mode_full">Full brightness</string>
-    <string name="preferences_collector_low_battery_action_nothing">Nothing</string>
-    <string name="preferences_collector_low_battery_action_stop">Stop collecting</string>
     <string name="preferences_app_theme_mode_dark">Dark</string>
     <string name="preferences_app_theme_mode_light">Light</string>
     <string name="preferences_app_theme_mode_system">System</string>

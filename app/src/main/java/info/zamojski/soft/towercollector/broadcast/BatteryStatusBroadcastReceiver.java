@@ -25,18 +25,10 @@ public class BatteryStatusBroadcastReceiver extends BroadcastReceiver {
         if (action == null) {
             return;
         }
-        if (!isStopActionConfigured(context)) {
-            return;
-        }
         if (isStopRequired(context, action, intent)) {
             Timber.d("onReceive(): Low battery condition met (%s), stopping collector", action);
             context.stopService(new Intent(context, CollectorService.class));
         }
-    }
-
-    private boolean isStopActionConfigured(Context context) {
-        String prefAction = MyApplication.getPreferencesProvider().getCollectorLowBatteryAction();
-        return context.getString(R.string.preferences_collector_low_battery_action_entries_value_stop).equals(prefAction);
     }
 
     private boolean isStopRequired(Context context, String action, Intent intent) {
