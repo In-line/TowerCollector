@@ -223,7 +223,11 @@ public class CollectorService extends Service {
         EventBus.getDefault().register(this);
         // register receiver
         ContextCompat.registerReceiver(MyApplication.getApplication(), stopRequestBroadcastReceiver, new IntentFilter(BROADCAST_INTENT_STOP_SERVICE), ContextCompat.RECEIVER_NOT_EXPORTED);
-        registerReceiver(batteryStatusBroadcastReceiver, new IntentFilter(Intent.ACTION_BATTERY_LOW));
+        IntentFilter batteryStatusFilter = new IntentFilter();
+        batteryStatusFilter.addAction(Intent.ACTION_BATTERY_CHANGED);
+        batteryStatusFilter.addAction(Intent.ACTION_BATTERY_LOW);
+        batteryStatusFilter.addAction(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED);
+        registerReceiver(batteryStatusBroadcastReceiver, batteryStatusFilter);
         registerReceiver(locationModeOrProvidersChanged, new IntentFilter(LocationManager.MODE_CHANGED_ACTION));
         registerReceiver(locationModeOrProvidersChanged, new IntentFilter(LocationManager.PROVIDERS_CHANGED_ACTION));
     }

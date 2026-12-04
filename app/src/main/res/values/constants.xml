@@ -115,6 +115,14 @@
     <string name="preferences_collector_low_battery_action_entries_value_none" translatable="false">none</string>
     <string name="preferences_collector_low_battery_action_entries_value_stop" translatable="false">stop</string>
 
+    <string name="preferences_collector_low_battery_level_key" translatable="false">collector_low_battery_level</string>
+    <integer name="preferences_collector_low_battery_level_default_value" translatable="false">15</integer>
+    <integer name="preferences_collector_low_battery_level_min_value" translatable="false">5</integer>
+    <integer name="preferences_collector_low_battery_level_max_value" translatable="false">50</integer>
+    <integer name="preferences_collector_low_battery_level_increment_value" translatable="false">5</integer>
+    <string name="preferences_collector_low_battery_respect_battery_saver_key" translatable="false">collector_low_battery_respect_battery_saver</string>
+    <bool name="preferences_collector_low_battery_respect_battery_saver_default_value" translatable="false">false</bool>
+
     <string name="preferences_collector_frequency_throttling_key" translatable="false">frequency_throttling</string>
     <integer name="preferences_collector_frequency_throttling_default_value" translatable="false">0</integer>
     <integer name="preferences_collector_frequency_throttling_min_value" translatable="false">0</integer>

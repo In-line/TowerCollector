@@ -126,6 +126,16 @@ public class PreferencesProvider {
         return value;
     }
 
+    public int getCollectorLowBatteryLevel() {
+        int value = integerPreferenceProvider.getPreference(R.string.preferences_collector_low_battery_level_key, R.integer.preferences_collector_low_battery_level_default_value);
+        return value;
+    }
+
+    public boolean getCollectorLowBatteryRespectBatterySaver() {
+        boolean value = booleanPreferenceProvider.getPreference(R.string.preferences_collector_low_battery_respect_battery_saver_key, R.bool.preferences_collector_low_battery_respect_battery_saver_default_value);
+        return value;
+    }
+
     public boolean getStartCollectorAtStartup() {
         boolean value = booleanPreferenceProvider.getPreference(R.string.preferences_start_collector_at_startup_key, R.bool.preferences_start_collector_at_startup_default_value);
         return value;

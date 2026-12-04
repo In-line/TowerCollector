@@ -441,6 +441,11 @@
     <string name="preferences_start_collector_at_boot_off_summary">The app will not start collecting at device boot. The app can be installed anywhere. The background location permission must be granted to use this function, otherwise the app will not be able to collect measurements.</string>
     <string name="preferences_collector_low_battery_action_title">Low battery action</string>
     <string name="preferences_collector_low_battery_action_summary">Defines what will happen when battery level goes low and collector is running.</string>
+    <string name="preferences_collector_low_battery_level_title">Low battery level</string>
+    <string name="preferences_collector_low_battery_level_summary">Battery percentage at which the low battery action below is triggered while collecting.</string>
+    <string name="preferences_collector_low_battery_respect_battery_saver_title">Respect Android battery saver</string>
+    <string name="preferences_collector_low_battery_respect_battery_saver_on_summary">Collecting will also stop when Android reports low battery or turns on Battery Saver, even if that happens above the selected level.</string>
+    <string name="preferences_collector_low_battery_respect_battery_saver_off_summary">Only the selected battery level is used. Android\'s own low battery warning and Battery Saver are ignored.</string>
     <string name="preferences_collector_frequency_throttling_title">Throttle collection frequency</string>
     <string name="preferences_collector_frequency_throttling_summary">Defines the minimum time interval between measurements collection. Set value to 0 to disable.\n<b>[s]</b></string>
     <string name="preferences_import_database_title">Import database</string>
