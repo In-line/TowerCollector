@@ -117,9 +117,9 @@
 
     <string name="preferences_collector_low_battery_level_key" translatable="false">collector_low_battery_level</string>
     <integer name="preferences_collector_low_battery_level_default_value" translatable="false">15</integer>
-    <integer name="preferences_collector_low_battery_level_min_value" translatable="false">5</integer>
+    <integer name="preferences_collector_low_battery_level_min_value" translatable="false">0</integer>
     <integer name="preferences_collector_low_battery_level_max_value" translatable="false">50</integer>
-    <integer name="preferences_collector_low_battery_level_increment_value" translatable="false">5</integer>
+    <integer name="preferences_collector_low_battery_level_increment_value" translatable="false">1</integer>
     <string name="preferences_collector_low_battery_respect_battery_saver_key" translatable="false">collector_low_battery_respect_battery_saver</string>
     <bool name="preferences_collector_low_battery_respect_battery_saver_default_value" translatable="false">false</bool>
 

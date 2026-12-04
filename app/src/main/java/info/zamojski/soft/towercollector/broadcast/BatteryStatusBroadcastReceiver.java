@@ -17,6 +17,8 @@ import timber.log.Timber;
 
 public class BatteryStatusBroadcastReceiver extends BroadcastReceiver {
 
+    private static final int DISABLED_LEVEL = 100;
+
     @Override
     public void onReceive(Context context, Intent intent) {
         String action = intent == null ? null : intent.getAction();
@@ -44,6 +46,9 @@ public class BatteryStatusBroadcastReceiver extends BroadcastReceiver {
                 return false;
             }
             int threshold = MyApplication.getPreferencesProvider().getCollectorLowBatteryLevel();
+            if (threshold >= DISABLED_LEVEL) {
+                return false;
+            }
             Timber.d("isStopRequired(): Battery level %d%%, selected threshold %d%%", level, threshold);
             return level <= threshold;
         }
