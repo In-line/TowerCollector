@@ -443,7 +443,7 @@
     <string name="preferences_collector_low_battery_action_summary">Defines what will happen when battery level goes low and collector is running.</string>
     <string name="preferences_collector_low_battery_level_title">Low battery level</string>
     <string name="preferences_collector_low_battery_level_summary">Battery percentage at which the low battery action below is triggered while collecting. Set to 100 to disable the level check.</string>
-    <string name="preferences_collector_low_battery_respect_battery_saver_title">Respect Android battery saver</string>
+    <string name="preferences_collector_low_battery_respect_battery_saver_title">Respect battery saver</string>
     <string name="preferences_collector_low_battery_respect_battery_saver_on_summary">Collecting will also stop when Android reports low battery or turns on Battery Saver, even if that happens above the selected level.</string>
     <string name="preferences_collector_low_battery_respect_battery_saver_off_summary">Only the selected battery level is used. Android\'s own low battery warning and Battery Saver are ignored.</string>
     <string name="preferences_collector_frequency_throttling_title">Throttle collection frequency</string>
